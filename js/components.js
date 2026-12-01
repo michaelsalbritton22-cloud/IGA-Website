@@ -29,13 +29,11 @@ Where Every Round Counts
 
 <a href="players.html">Players</a>
 
-<a href="Rounds.html">Rounds</a>
+<a href="rounds.html">Rounds</a>
 
 <a href="courses.html">Courses</a>
 
-<a href="Championships.html">Championships</a>
-
-<a href="stats.html">Stats</a>
+<a href="championships.html">Championships</a>
 
 <a href="rules.html">Rules</a>
 
